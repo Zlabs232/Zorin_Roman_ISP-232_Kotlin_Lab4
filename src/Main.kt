@@ -20,6 +20,10 @@ fun main() {
 
     //Task 6
     println("Опыт для 5 уровня: ${calculateXP(5)}")
+
+    //Task 7
+    println("Меч в инвентаре: ${checkInventory("Меч")}")
+    println("Зелье в инвентаре: ${checkInventory("Зелье")}")
 }
 fun showGameLogo() = println("=== EPIC QUEST ===")
 
@@ -32,3 +36,5 @@ fun createQuest(t: String, r: Int = 50, m: Boolean = false) =
     println("Квест: $t (Награда: $r золота${if (m) " | ОСНОВНОЙ" else ""})")
 
 fun calculateXP(l: Int) = l * 1000
+
+fun checkInventory(i: String) = i == "Меч"
