@@ -13,6 +13,10 @@ fun main() {
     //Task 4
     spawnEnemy("Тролль", 300)
     spawnEnemy("Мопсярочник", 500, true)
+
+    //Task 5
+    createQuest("Найти кота")
+    createQuest("Спасти принцессу", 100, true)
 }
 fun showGameLogo() = println("=== EPIC QUEST ===")
 
@@ -20,3 +24,6 @@ fun showEnemy(n: String, l: Int) = println("Враг: $n (Уровень: $l)")
 
 fun spawnEnemy(n: String, h: Int = 100, b: Boolean = false) =
     println("Враг: $n (Здоровье: $h HP${if (b) " | БОСС!" else ""}")
+
+fun createQuest(t: String, r: Int = 50, m: Boolean = false) =
+    println("Квест: $t (Награда: $r золота${if (m) " | ОСНОВНОЙ" else ""})")
