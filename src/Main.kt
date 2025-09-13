@@ -65,3 +65,5 @@ fun createWeapon(d: Int, m: Boolean) = "${if (m) "Магическое" else "О
 fun heal() = println("Лечение: +10 HP")
 fun heal(a: Int) = println("Лечение: +$a HP")
 fun heal(a: Int, p: Boolean) = println(if (p) "Выпито зелье (+$a HP)" else "Заклинание лечения (+$a HP)")
+
+
