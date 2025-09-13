@@ -17,6 +17,9 @@ fun main() {
     //Task 5
     createQuest("Найти кота")
     createQuest("Спасти принцессу", 100, true)
+
+    //Task 6
+    println("Опыт для 5 уровня: ${calculateXP(5)}")
 }
 fun showGameLogo() = println("=== EPIC QUEST ===")
 
@@ -27,3 +30,5 @@ fun spawnEnemy(n: String, h: Int = 100, b: Boolean = false) =
 
 fun createQuest(t: String, r: Int = 50, m: Boolean = false) =
     println("Квест: $t (Награда: $r золота${if (m) " | ОСНОВНОЙ" else ""})")
+
+fun calculateXP(l: Int) = l * 1000
