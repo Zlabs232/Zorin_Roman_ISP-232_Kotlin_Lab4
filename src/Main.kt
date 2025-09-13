@@ -9,6 +9,10 @@ fun main() {
     //Task 3
     spawnEnemy("Волк")
     spawnEnemy("Дракон", 2, true)
+
+    //Task 4
+    spawnEnemy("Тролль", 300)
+    spawnEnemy("Мопсярочник", 500, true)
 }
 fun showGameLogo() = println("=== EPIC QUEST ===")
 
