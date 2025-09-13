@@ -24,6 +24,11 @@ fun main() {
     //Task 7
     println("Меч в инвентаре: ${checkInventory("Меч")}")
     println("Зелье в инвентаре: ${checkInventory("Зелье")}")
+
+    //Task 8
+    castSpell()
+    castSpell("Огненный шар")
+    castSpell("Ледяная стрела", 50)
 }
 fun showGameLogo() = println("=== EPIC QUEST ===")
 
@@ -38,3 +43,8 @@ fun createQuest(t: String, r: Int = 50, m: Boolean = false) =
 fun calculateXP(l: Int) = l * 1000
 
 fun checkInventory(i: String) = i == "Меч"
+
+fun castSpell() = println("Каст случайного заклинания!")
+fun castSpell(s: String) = println("Каст заклинания $s!")
+fun castSpell(s: String, p: Int) = println("Каст $s с силой $p!")
+
