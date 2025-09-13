@@ -29,6 +29,11 @@ fun main() {
     castSpell()
     castSpell("Огненный шар")
     castSpell("Ледяная стрела", 50)
+
+    //Task 9
+    println(createWeapon("Меч"))
+    println(createWeapon("Лук", 25))
+    println(createWeapon(30, true))
 }
 fun showGameLogo() = println("=== EPIC QUEST ===")
 
@@ -48,3 +53,6 @@ fun castSpell() = println("Каст случайного заклинания!")
 fun castSpell(s: String) = println("Каст заклинания $s!")
 fun castSpell(s: String, p: Int) = println("Каст $s с силой $p!")
 
+fun createWeapon(n: String) = "Оружие: $n"
+fun createWeapon(n: String, d: Int) = "Оружие: $n (Урон: $d)"
+fun createWeapon(d: Int, m: Boolean) = "${if (m) "Магическое" else "Обычное"} оружие (Урон: $d)"
